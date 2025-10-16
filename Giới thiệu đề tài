@@ -1,0 +1,1 @@
+thiết kế thiết bị đo nhịp tim và nồng độ oxy trong máu đưa dữ liệu lên webserver(sử dụng vi điều khiển ESP32,cảm biến nhịp tim và nồng độ oxy trong máu MAX30102,màn hình OLED)
